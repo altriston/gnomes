@@ -1,0 +1,9 @@
+{
+  "entity.gnomes.gnome": "Гном",
+  "item.gnomes.stone_spear": "Каменное копьё",
+  "item.gnomes.magic_pollen": "Волшебная пыльца",
+  "item.gnomes.magic_pollen.desc": "ПКМ по блоку: 10 минут враждебные мобы спавнятся чаще на площади 5x5",
+  "item.gnomes.gnome_spawn_egg": "Яйцо призыва гнома",
+  "message.gnomes.wants_flower": "Гном просит цветок: %s",
+  "message.gnomes.pollen_used": "Пыльца мерцает... в темноте что-то зашевелилось"
+}

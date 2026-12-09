@@ -1,0 +1,7 @@
+{
+  "type": "gnomes:gnome_village",
+  "biomes": "#gnomes:has_structure/gnome_village",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

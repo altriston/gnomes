@@ -1,0 +1,9 @@
+{
+  "entity.gnomes.gnome": "Gnome",
+  "item.gnomes.stone_spear": "Stone Spear",
+  "item.gnomes.magic_pollen": "Magic Pollen",
+  "item.gnomes.magic_pollen.desc": "Right-click a block: for 10 minutes more hostile mobs spawn in a 5x5 area",
+  "item.gnomes.gnome_spawn_egg": "Gnome Spawn Egg",
+  "message.gnomes.wants_flower": "The gnome wants a flower: %s",
+  "message.gnomes.pollen_used": "The pollen glitters... something stirs in the dark"
+}
